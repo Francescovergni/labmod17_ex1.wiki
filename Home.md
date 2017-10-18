@@ -17,11 +17,9 @@ Per il manico sono partito da una sfera.
 
 ## 4
 La sfera l’ho scalata col comando SCALA su tutti e tre gli assi.
+Dopo di che ho eliminato metà superficie per lavorare più facilmente e ho spostato manualmente i vertici seguendo il contorno del manico. A quel punto ho attivato il TURBOSMOOTH.
 
 ![](https://raw.githubusercontent.com/Francescovergni/labmod17_ex1/master/img/tutorial/4.png)
-
-## 5
-Dopo di che ho eliminato metà superficie per lavorare più facilmente e ho spostato manualmente i vertici seguendo il contorno del manico. A quel punto ho attivato il TURBOSMOOTH.
 
 
 ## 6
@@ -30,12 +28,12 @@ Per il pezzo in centro tra manico e lama ho creato una BOX delle dimensioni gius
 ![](https://raw.githubusercontent.com/Francescovergni/labmod17_ex1/master/img/tutorial/7.png)
 
 ## 7
-Al piccolo parallelepipedo ho aggiunto spigoli con lo SWIFT LOOP per creare le parti curve che poi ho realizzato spostando manualmente i vertici che mi interessavano.
+Al piccolo parallelepipedo ho aggiunto spigoli con lo SWIFT LOOP per creare le parti curve che poi ho realizzato spostando manualmente i vertici che mi interessavano. inoltre ho azionato il TURBOSMOOTH per migliorare il pezzo.
 
 ![](https://raw.githubusercontent.com/Francescovergni/labmod17_ex1/master/img/tutorial/6.png)
 
 ## 8
-A questo punto ho unito i tre pezzi e ho applicato il TURBOSMOOTH dopo di che ho specchiato con MIRROR lungo il giusto asse, per avere l’oggetto 3D finale.
+A questo punto ho unito i tre pezzi con il comando ATTACH e ho applicato il TURBOSMOOTH a tutto il coltello, dopo di che ho specchiato con MIRROR lungo il giusto asse, per avere l’oggetto 3D finale e ho unito tutto con ATTACH.
 
 ![](https://raw.githubusercontent.com/Francescovergni/labmod17_ex1/master/img/tutorial/8.png)
 
