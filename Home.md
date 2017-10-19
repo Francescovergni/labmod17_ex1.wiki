@@ -33,5 +33,6 @@ Al piccolo parallelepipedo ho aggiunto spigoli con lo SWIFT LOOP per creare le p
 
 ## 8
 A questo punto ho unito i tre pezzi con il comando ATTACH e ho applicato il TURBOSMOOTH a tutto il coltello, dopo di che ho specchiato con MIRROR lungo il giusto asse, per avere l’oggetto 3D finale e ho unito tutto con ATTACH.
+
 ![](https://raw.githubusercontent.com/Francescovergni/labmod17_ex1/master/img/tutorial/7.png)
 
